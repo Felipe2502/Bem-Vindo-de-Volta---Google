@@ -1,0 +1,156 @@
+* {
+    margin: 0;
+    padding: 0;
+    --primary-color2: #383838;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-image: url('https://siecon.com.br/wp-content/uploads/2022/09/img_heca.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.container {
+    border-radius: 14px;
+    max-width: 390px;
+    height: 77vh;
+    margin: 0 auto;
+    position: relative;
+    top: 70px;
+    background-color: rgba(134, 171, 241, 0.4);
+    -webkit-backdrop-filter: blur(5px);
+    backdrop-filter: blur(5px);
+}
+
+h1 {
+    text-align: center;
+    font-size: 15pt;
+    line-height: 7.0;
+}
+
+input {
+    display: block;
+    margin: 0 auto;
+    max-width: 320px;
+    width: 314px;
+    height: 5vh;
+    position: relative;
+    top: -34px;
+    text-align: left;
+    padding: 0px 51px;
+    font-size: 12pt;
+    cursor: pointer;
+}
+
+input,
+a {
+    text-decoration: none;
+}
+
+.googleicon {
+    max-width: 40px;
+    width: 39px;
+    position: relative;
+    top: -65px;
+    mix-blend-mode: multiply;
+    left: 11%;
+}
+
+.input2 {
+    position: relative;
+    top: -44px;
+}
+
+.faceicon {
+    max-width: 36px;
+    width: 32px;
+    mix-blend-mode: multiply;
+    position: relative;
+    top: -76px;
+    left: 12%;
+}
+
+.input3 {
+    position: relative;
+    top: -54px;
+}
+
+.twittericon {
+    max-width: 60px;
+    width: 59px;
+    position: relative;
+    left: 9%;
+    mix-blend-mode: multiply;
+    top: -82px;
+}
+
+hr {
+    max-width: 107px;
+    position: relative;
+    top: -36px;
+    left: 10%;
+    color: var(--primary-color2);
+}
+
+h2 {
+    font-size: 14pt;
+    font-weight: bold;
+    position: relative;
+    left: 43%;
+    top: -50px;
+}
+
+.hr2 {
+    position: relative;
+    left: 55%;
+    top: -60px;
+    max-width: 129px;
+    color: var(--primary-color2);
+}
+
+.input4 {
+    margin-top: 2%;
+    max-width: 210px;
+    width: 208px;
+    cursor: none;
+}
+
+.usuarioicon {
+    max-width: 26px;
+    width: 24px;
+    mix-blend-mode: multiply;
+    position: absolute;
+    left: 13%;
+    margin-top: -63px;
+}
+
+.input5 {
+    margin-top: 2%;
+    max-width: 210px;
+    width: 208px;
+    cursor: none;
+}
+
+.cadeadoicon {
+    max-width: 20px;
+    width: 14px;
+    position: relative;
+    right: 34%;
+    top: -59px;
+    margin: 0 auto;
+    mix-blend-mode: multiply;
+    display: block;
+}
+
+.spancontainer {
+    text-align: center;
+    line-height: 1.2;
+    position: absolute;
+    top: 433px;
+    left: 31%;
+    font-weight: bold;
+}
